@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="it">
+<head>
+<meta charset="utf-8"/>
+<title>Contatti — NAYA</title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="../css/styles.css" rel="stylesheet"/>
+<style>
+    .contact-address-strip{
+      margin-top:16px;
+      padding-left:2px;
+    }
+    .contact-address-grid{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:22px;
+      align-items:start;
+    }
+    .contact-strip-title{
+      font-weight:700;
+      font-size:13px;
+      letter-spacing:.2px;
+      opacity:.92;
+    }
+    .contact-strip-body{
+      margin-top:6px; /* slightly tighter than before, affects both columns equally */
+      line-height:1.5;
+    }
+
+    /* Compact team contacts (no sub-boxes, tighter spacing) */
+    .team-grid{ gap:12px; }
+    .person-card{ padding:14px; }
+    .person-head{ margin-bottom:8px; }
+    .person-meta{ margin-top:8px; display:grid; gap:8px; }
+    .person-line{ display:flex; gap:12px; align-items:baseline; }
+    .person-k{ font-size:12px; min-width:54px; opacity:.85; }
+    .person-v{ font-size:13px; }
+
+    /* Top contact lines */
+    .contact-line{ display:flex; gap:14px; align-items:flex-start; }
+    .contact-line-k{ font-weight:700; font-size:13px; letter-spacing:.2px; opacity:.92; min-width:62px; }
+    .contact-line-v{ display:flex; flex-direction:column; gap:4px; }
+    .contact-line-sub{ font-size:12px; opacity:.78; }
+
+
+    @media (max-width:860px){
+      .contact-address-grid{
+        grid-template-columns:1fr;
+        gap:14px;
+      }
+      .team-grid{
+        grid-template-columns:1fr;
+      }
+      .person-meta{ gap:5px; }
+      .person-k{ min-width:52px; }
+    }
+  </style>
+</head>
+<body>
+<header class="header">
+<div class="wrap navwrap">
+<a aria-label="NAYA home" class="brand" href="index.html">
+<span class="brand-main">NAYA</span>
+<span class="brand-sub">joinery carpentry</span>
+</a>
+<button aria-controls="site-nav" aria-expanded="false" aria-label="Open menu" class="nav-toggle" type="button">
+<span aria-hidden="true" class="nav-toggle-icon"></span>
+</button>
+<div aria-hidden="true" class="nav-backdrop" data-nav-close=""></div>
+<nav aria-label="Primary" class="nav" id="site-nav">
+<a href="index.html">Home</a>
+<a href="projects.html">Progetti</a>
+<a href="services.html">Servizi</a>
+<a href="about.html">Chi siamo</a>
+<a class="active" href="contact.html">Contatti</a>
+</nav>
+</div>
+</header>
+<main class="wrap">
+<section class="section">
+<h1>Contatti</h1>
+<p class="muted">Per richieste, sopralluoghi, programmazione o discussioni generali di progetto, contattaci tramite i dati qui sotto.</p>
+<p class="actions-row" style="margin-top:14px;">
+<a class="btn" href="mailto:info@nayacarpentry.com">Scrivici</a>
+<a class="btn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=info@nayacarpentry.com" rel="noopener" target="_blank">Email via Gmail</a>
+<button class="btn" data-email="info@nayacarpentry.com" id="copyEmailBtn" type="button">Copia email</button>
+</p>
+<div class="contact-lines" style="margin-top:14px;">
+<div class="contact-line">
+<div class="contact-line-k">Email</div>
+<div class="contact-line-v">
+<a class="contact-inline-link" href="mailto:info@nayacarpentry.com">info@nayacarpentry.com</a>
+<span class="contact-line-sub muted">Precedente (ancora monitorato):<a class="contact-inline-link" href="mailto:nayacarpentry@gmail.com">nayacarpentry@gmail.com</a></span>
+</div>
+</div>
+</div>
+<div style="margin-top:16px;">
+<div class="cardtitle">Contatti del team</div>
+<p class="muted" style="margin:6px 0 0;">Linee dirette per programmazione, coordinamento cantiere e amministrazione.</p>
+<div class="team-grid">
+<div class="person-card">
+<div class="person-head">
+<div class="person-name">Alexandros Antoniadis</div>
+<div class="person-role muted">
+              Co-Direttore · Rilievi, Progettazione &amp; Consegna Tecnica
+            </div>
+</div>
+<div class="person-meta">
+<div class="person-line">
+<span class="person-k muted">Email</span>
+<a class="person-v contact-inline-link" href="mailto:alexandros@nayacarpentry.com">alexandros@nayacarpentry.com</a>
+</div>
+<div class="person-line">
+<span class="person-k muted">Telefono</span>
+<a class="person-v contact-inline-link" href="tel:+447907139701">+44 7907 139701</a>
+</div>
+</div></div>
+<div class="person-card">
+<div class="person-head">
+<div class="person-name">Enkelian Tzoutzis</div>
+<div class="person-role muted">
+              Co-Direttore · Coordinamento di cantiere · Supervisione progetto
+            </div>
+</div>
+<div class="person-meta">
+<div class="person-line">
+<span class="person-k muted">Email</span>
+<a class="person-v contact-inline-link" href="mailto:enkelian@nayacarpentry.com">enkelian@nayacarpentry.com</a>
+</div>
+<div class="person-line">
+<span class="person-k muted">Telefono</span>
+<a class="person-v contact-inline-link" href="tel:+447983480065">+44 7983 480065</a>
+</div>
+</div></div>
+<div class="person-card">
+<div class="person-head">
+<div class="person-name">Stefano Di Prisco</div>
+<div class="person-role muted">
+              Coordinamento progetto · Comunicazione con il cliente
+            </div>
+</div>
+<div class="person-meta">
+<div class="person-line">
+<span class="person-k muted">Email</span>
+<a class="person-v contact-inline-link" href="mailto:stefano@nayacarpentry.com">stefano@nayacarpentry.com</a>
+</div>
+<div class="person-line">
+<span class="person-k muted">Telefono</span>
+<a class="person-v contact-inline-link" href="tel:+447491726515">+44 7491 726515</a>
+</div>
+</div></div>
+<div class="person-card">
+<div class="person-head">
+<div class="person-name">Carmen Woak</div>
+<div class="person-role muted">
+              Amministrazione · Fatturazione &amp; Gestione
+            </div>
+</div>
+<div class="person-meta">
+<div class="person-line">
+<span class="person-k muted">Email</span>
+<a class="person-v contact-inline-link" href="mailto:carmen@nayacarpentry.com">carmen@nayacarpentry.com</a>
+</div>
+<div class="person-line">
+<span class="person-k muted">Telefono</span>
+<a class="person-v contact-inline-link" href="tel:+447739312467">+44 7739 312467</a>
+</div>
+</div></div>
+</div>
+<p class="muted" style="margin-top:12px;">
+        Se non siete sicuri di chi contattare, utilizzate <a class="contact-inline-link" href="mailto:info@nayacarpentry.com">info@nayacarpentry.com</a>.</p>
+</div>
+<div class="contact-address-strip">
+<div class="contact-address-grid">
+<div>
+<div class="contact-strip-title">Sede</div>
+<div class="muted contact-strip-body">London, UK</div>
+</div>
+<div>
+<div class="contact-strip-title">Indirizzo registrato</div>
+<div class="muted contact-strip-body">105 Grove Road<br/>London, UK<br/>E18 2JY</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="footer">
+<div class="wrap" style="display:flex; justify-content:space-between; align-items:center; gap:16px;">
+<div>© NAYA — All rights reserved</div>
+<div class="footlinks">
+<a href="https://www.linkedin.com/" rel="noopener" target="_blank">LinkedIn</a>
+<a href="privacy-policy.html">Informativa sulla privacy</a>
+<div class="lang-switcher" id="langSwitch"><button class="lang-fab" id="langBtn" type="button" aria-haspopup="listbox" aria-expanded="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18"></path><path d="M12 3a14 14 0 0 1 0 18"></path><path d="M12 3a14 14 0 0 0 0 18"></path></svg></button><div class="lang-menu" id="langMenu" role="listbox"><button class="lang-item" data-lang="en" role="option" type="button">English</button><button class="lang-item" data-lang="el" role="option" type="button">Ελληνικά</button><button class="lang-item" data-lang="it" role="option" type="button">Italiano</button><button class="lang-item" data-lang="es" role="option" type="button">Español</button><button class="lang-item" data-lang="fr" role="option" type="button">Français</button><button class="lang-item" data-lang="zh" role="option" type="button">中文</button><button class="lang-item" data-lang="ar" role="option" type="button">العربية</button></div></div>
+</div>
+</footer>
+<script defer="" src="../js/script.js"></script>
+</body>
+</html>

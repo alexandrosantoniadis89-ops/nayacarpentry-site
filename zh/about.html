@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<title>关于 — NAYA</title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="../css/styles.css" rel="stylesheet"/>
+<!-- About page typography (keeps global layout + prose paragraphs) -->
+<style>
+    .about-prose{max-width:880px}
+    .about-prose p{
+      margin:0 0 14px 0;
+      text-indent:1.25em;
+      opacity:.85;
+    }
+    .about-prose p.no-indent{ text-indent:0 }
+
+    .about-prose .topicline{
+      margin:18px 0 8px 0;
+      text-indent:0;
+      font-weight:600;
+      opacity:.92;
+      letter-spacing:.1px;
+    }
+
+    .about-prose .mutedline{
+      margin:0 0 14px 0;
+      text-indent:0;
+      opacity:.85;
+    }
+
+    .about-prose .emphasis{
+      text-indent:0;
+      font-weight:600;
+      opacity:.95;
+      margin:18px 0 18px 0;
+    }
+
+    .about-prose .closing{
+      text-indent:0;
+      margin-top:18px;
+      opacity:.9;
+    }
+  </style>
+</head>
+<body>
+<header class="header">
+<div class="wrap navwrap">
+<a aria-label="NAYA home" class="brand" href="index.html">
+<span class="brand-main">NAYA</span>
+<span class="brand-sub">joinery carpentry</span>
+</a>
+<button aria-controls="site-nav" aria-expanded="false" aria-label="Open menu" class="nav-toggle" type="button">
+<span aria-hidden="true" class="nav-toggle-icon"></span>
+</button>
+<div aria-hidden="true" class="nav-backdrop" data-nav-close=""></div>
+<nav aria-label="Primary" class="nav" id="site-nav">
+<a href="index.html">首页</a>
+<a href="projects.html">项目</a>
+<a href="services.html">服务</a>
+<a class="active" href="about.html">关于</a>
+<a href="contact.html">联系</a>
+</nav>
+</div>
+</header>
+<main class="wrap">
+<section class="section">
+<h1>关于</h1>
+<p class="lead">NAYA 专注于厨房安装及高要求木作应用，项目覆盖伦敦、英国各地及国际范围。</p>
+<div class="about-prose">
+<p class="no-indent">我们的工作涵盖私人、商业与零售环境，强调技术可靠的执行与现场干净、可控的结果。</p>
+<p>我们的角色位于设计意图与真实现场条件之间。我们负责构造如何放线、集成并在其环境中完成，考虑公差、接口以及建筑本身的行为。目标始终一致：安装呈现正确、按预期运行，并在时间维度上保持稳定表现，不依赖后期的纠偏调整。</p>
+<p>我们的工作方式源于长期的家具级木作与现场安装技术经验。这种对构造的理解来自 NAYA 团队本身，并影响从早期评估到最终执行的每个决定。明确哪些必须固定、哪些可以调整、以及哪里需要预留，是无压力、无妥协交付的关键。</p>
+<p class="emphasis">安装精度决定构造的表现。若从一开始就匹配正确，功能由安装本身实现，而非最后阶段的强行校正。这样，机构与可动部件才能按设计运作，保持自然动作与整体手感。</p>
+<p>许多项目涉及多个构件、专项饰面与混合装配，必须在最终阶段精确汇合。在这种情况下，我们以清晰的构造逻辑与受控工序推进，使每个元素都能准确融入整体施工。</p>
+<p>当现场出现限制时，我们评估条件、提出可行的技术选项，并与相关方对齐，使决策能够及时落地，避免不必要的延误。</p>
+<p>我们专注于严谨测量、受控放线与干净对齐，目标是成果呈现正确、按预期运行，并符合规范与空间所期待的质量。</p>
+<p class="closing">如需更多信息或讨论项目，请<a href="contact.html">与我们联系</a>。</p>
+</div>
+<p class="actions-row">
+<a class="btn" href="services.html">服务</a>
+<a class="btn" href="contact.html">联系</a>
+</p>
+</section>
+</main>
+<footer class="footer">
+<div class="wrap" style="display:flex; justify-content:space-between; align-items:center; gap:16px;">
+<div>© NAYA — All rights reserved</div>
+<div class="footlinks">
+<a href="https://www.linkedin.com/" rel="noopener" target="_blank">LinkedIn</a>
+<a href="privacy-policy.html">隐私政策</a>
+<div class="lang-switcher" id="langSwitch"><button class="lang-fab" id="langBtn" type="button" aria-haspopup="listbox" aria-expanded="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18"></path><path d="M12 3a14 14 0 0 1 0 18"></path><path d="M12 3a14 14 0 0 0 0 18"></path></svg></button><div class="lang-menu" id="langMenu" role="listbox"><button class="lang-item" data-lang="en" role="option" type="button">English</button><button class="lang-item" data-lang="el" role="option" type="button">Ελληνικά</button><button class="lang-item" data-lang="it" role="option" type="button">Italiano</button><button class="lang-item" data-lang="es" role="option" type="button">Español</button><button class="lang-item" data-lang="fr" role="option" type="button">Français</button><button class="lang-item" data-lang="zh" role="option" type="button">中文</button><button class="lang-item" data-lang="ar" role="option" type="button">العربية</button></div></div>
+</div>
+</footer>
+<script defer="" src="../js/script.js"></script>
+</body>
+</html>
